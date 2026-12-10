@@ -84,7 +84,8 @@ Odobreno 29.10.2026 posle pregleda preview-a („sve izgleda dobro”): ostaju t
 4. [x] Provere: zaglavlja, `robots.txt`, `app-ads.txt`, preusmerenja, 404 (komande su u DEPLOYMENT.md). 29.10.: sve prolazi, `app-ads.txt` bajt-identičan
 5. [x] Merge `site-v2` → `main` (29.10., PR #1; urađen pre koraka 2, pa je sajt nekoliko minuta bio pokvaren). Cloudflare od tada sam objavljuje svaku izmenu na `main`.
 6. [x] Posle nekoliko dana bez problema: obriši `CNAME` iz repoa i ugasi GitHub Pages.
-      29.10.: `CNAME` obrisan i GitHub Pages isključen (odluka studija).
+      29.10.: `CNAME` obrisan (Pages je tada samo odvojen od domena i ostao javan na `dimitrijepejkic.github.io/abravastudio/`).
+      10.12.: GitHub Pages stvarno isključen (Unpublish + Branch → None); GitHub API vraća 404 za Pages.
 
 **Povratak na stari sajt:** ukloni custom domain sa Worker-a i vrati sačuvane DNS zapise (detalji u DEPLOYMENT.md).
 
