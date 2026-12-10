@@ -41,7 +41,7 @@ The ordered pre-launch steps for the studio are in [GO_LIVE.md](GO_LIVE.md) (Ser
 | `npm run test:links` | 0 broken |
 | `npm run test:e2e` | 50 passed, 2 skipped (mobile-only / desktop-only checks) |
 | `npm run check:store-links` | 7/7 live |
-| Visual check | not done for this change; review on the branch preview |
+| Visual check (branch preview on workers.dev) | game page EN + SR 1568 px: title, tagline, 6 feature cards, 8 new screenshots OK; key art still the old "Pixel Jump Game" art (expected); preview is `noindex` |
 | Note | the first unit run again failed all files with `reading 'config'` (Vitest re-optimizing deps on Windows); reruns passed |
 | Horizontal overflow at 360 / 768 / 1280 px | none on all 15 pages (2026-10-27, not re-run) |
 | Lighthouse (local) | 99–100 on all categories (2026-10-27, not re-run); see SEO_CHECKLIST.md |
