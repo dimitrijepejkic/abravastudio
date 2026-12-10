@@ -7,20 +7,17 @@ Stanje: **29. 10. 2026. — sajt je live na Cloudflare-u.** Kad nešto završiš
 
 ## Gde smo stali
 
-- Novi sajt je na grani **`site-v2`**, push-ovan na GitHub (29.10.).
-- Živi sajt (abravastudio.com, GitHub Pages sa grane `main`) **nije diran**.
+- Novi sajt je live na Cloudflare-u (29.10.). Cloudflare sam objavljuje svaku izmenu na grani `main`.
+- GitHub Pages je ugašen, a `CNAME` obrisan.
 - Tag za vraćanje na stari sajt: `legacy-gh-pages` (`6fa1d7e`), push-ovan na GitHub.
-- Sve automatske provere prolaze (`npm run verify`).
-
-> ⚠️ **Ne spajaj (merge) `site-v2` u `main` pre prebacivanja DNS-a.** GitHub Pages objavljuje `main`, pa bi se
-> živi sajt srušio.
+- Ostalo: n8n webhook (sekcija 10) i pravni naziv firme (sekcija 3).
 
 ---
 
 ## 1. Lokalni pregled (ti)
 
 - [x] `npm run preview` → http://127.0.0.1:8788. Prođi kroz sve stranice na oba jezika. (29.10.)
-- [ ] Na telefonu: `npm run dev -- --host`, pa otvori „Network” adresu iz terminala.
+- [x] Na telefonu: pregledan živi sajt, sve u redu. (10.12.)
 - [x] `npm run verify` mora da prođe bez grešaka. (29.10.)
 
 ## 2. Odluke i pregled sadržaja (ti)
@@ -52,7 +49,7 @@ Odobreno 29.10.2026 posle pregleda preview-a („sve izgleda dobro”): ostaju t
 
 ## 6. Cloudflare: jednokratno podešavanje (ti, u dashboard-u)
 
-- [ ] **Workers & Pages → Create → Import a repository** → `dimitrijepejkic/abravastudio`
+- [x] **Workers & Pages → Create → Import a repository** → `dimitrijepejkic/abravastudio` (29.10.)
   - Worker name: `abravastudio`
   - Production branch: `main`
   - Build command: `npm run build`
@@ -62,13 +59,12 @@ Odobreno 29.10.2026 posle pregleda preview-a („sve izgleda dobro”): ostaju t
       `PUBLIC_CF_ANALYTICS_TOKEN`. Sajt je bio „disabled“ (beacon je dobijao 404). Uključen 2026-10-30 sa
       ručnom JS snippet instalacijom (bez automatskog ubacivanja, da ne bude dupli beacon). Provereno:
       `/cdn-cgi/rum` vraća 204.
-- [ ] Posle toga `site-v2` dobija **preview link** (test verzija koju Google ne indeksira).
-      Build grane `main` će pasti dok se ne uradi prelazak. To je očekivano.
+- [x] ~~Preview link za `site-v2`~~: više nije potreban, jer je sajt pregledan direktno posle prelaska.
 
 ## 7. Pregled sajta (ti + ja)
 
-- [ ] Preview link na telefonu i računaru, oba jezika
-- [ ] Lighthouse merenje na preview linku (ja), rezultati u SEO_CHECKLIST.md
+- [x] Pregled na telefonu i računaru, oba jezika: urađen na živom sajtu umesto na preview linku (29.10. i 10.12.)
+- [ ] (Opciono) Lighthouse merenje na živom sajtu (ja), rezultati u SEO_CHECKLIST.md
 
 ## 8. Pre prelaska (ti)
 
@@ -107,7 +103,4 @@ Odobreno 29.10.2026 posle pregleda preview-a („sve izgleda dobro”): ostaju t
       4. Prikupljene mejl adrese (Sheets/baza/Brevo…): izvezi ako planiraš newsletter, inače obriši
       5. Javi, pa proveravam spolja da webhook više ne odgovara
       Ako se newsletter vraća: novi nasumičan Path + zaštita od spama, i odluka u DECISIONS.md.
-- [ ] (Opciono) Ukloni `abravastudio@gmail.com` sa Leap UP! stranice na Google Play-u ako ne treba da bude javan.
-      29.10.: listing ga i dalje prikazuje u „About the developer” (uz ime i adresu). To su podaci developer naloga:
-      Play Console → Settings → Developer account → Account details → Contact details. Promena može da čeka Google proveru.
 - [x] Na YouTube, TikTok i Discord profil dodaj link ka abravastudio.com (29.10., uradio studio)
