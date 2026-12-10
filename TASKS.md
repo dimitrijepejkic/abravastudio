@@ -14,6 +14,13 @@ The ordered pre-launch steps for the studio are in [GO_LIVE.md](GO_LIVE.md) (Ser
   the 8 store screenshots (replacing 6 older ones), new official trailer `z6GkGEwe-8E` and its poster.
   The game card now shows the whole key art in the wide layout (contain on the key art's sky color), so the new
   art's title isn't cropped
+- ✅ Leap UP! re-synced with the Play listing updated 2026-12-04 (checked 2026-12-10): store title
+  "Leap UP: Combo Jump & Climb" (renamed everywhere, studio decision), new short/full description (combos, momentum,
+  tilt or touch, six worlds incl. the moon, toxic goo, missions, under-16 no ads), the 8 new phone screenshots,
+  new trailer `Nw5c0ZEF2fs` and its poster. Kept on purpose: the regular icon (the store icon is a seasonal
+  Santa-hat variant) and "two-person studio" is not used on the site (studio decision)
+- ⬜ New feature graphic from the studio: the current key art and OG card still say "Pixel Jump Game". Drop the
+  1024×500 PNG in `src/assets/games/leap-up/feature-graphic.png`, update `keyArtAlt`, then `npm run brand`
 - ✅ Official Google Play badges (EN; official SR badge is Cyrillic, see DECISIONS.md D8), UTM-tagged links
 - ✅ No App Store button anywhere (no iOS release), and a test enforces it
 - ✅ Screenshot gallery with keyboard-accessible lightbox; click-to-load YouTube (nocookie)
@@ -23,19 +30,19 @@ The ordered pre-launch steps for the studio are in [GO_LIVE.md](GO_LIVE.md) (Ser
 - ✅ CI workflow (verification only, never deploys)
 - ✅ Docs: README, ARCHITECTURE, DECISIONS, DEPLOYMENT, SECURITY, SEO_CHECKLIST, PROJECT_PLAN, AGENTS
 
-## Last verification run (2026-10-29, local, Windows, after the Leap UP! 1.1.0 content sync)
+## Last verification run (2026-12-10, local, Windows, branch `leap-up-combo-update`, Play listing re-sync)
 
 | Check | Result |
 | --- | --- |
 | `npm run check` | 0 errors, 0 warnings |
 | `npm run lint` | clean |
 | `npm test` | 18/18 passed |
-| `npm run build` | 16 pages + sitemap + robots |
-| `npm run test:links` | 108 links, 0 broken |
+| `npm run build` | passed |
+| `npm run test:links` | 0 broken |
 | `npm run test:e2e` | 50 passed, 2 skipped (mobile-only / desktop-only checks) |
-| `npm run check:store-links` | 6/6 live, Play listing developer = Abrava Studio |
-| Visual check (local preview) | game page EN 1440 px + SR 360/390 px, home 1440 px, games 1440/900 px: key art, cards, gallery, trailer poster OK |
-| Note | one run failed all unit files with `reading 'config'` right after the shell's drive letter changed `e:` → `E:` (Vitest on Windows); rerun from `E:` passed |
+| `npm run check:store-links` | 7/7 live |
+| Visual check | not done for this change; review on the branch preview |
+| Note | the first unit run again failed all files with `reading 'config'` (Vitest re-optimizing deps on Windows); reruns passed |
 | Horizontal overflow at 360 / 768 / 1280 px | none on all 15 pages (2026-10-27, not re-run) |
 | Lighthouse (local) | 99–100 on all categories (2026-10-27, not re-run); see SEO_CHECKLIST.md |
 | `npm audit` | 0 vulnerabilities (2026-10-27, not re-run) |
@@ -48,7 +55,8 @@ Search Console, Cloudflare Web Analytics (needs a token).
 - 🟡 All copy, EN and SR: `src/i18n/ui.ts`, `src/content/games/leap-up.yaml`, privacy pages.
   "How we work" on About and the hero tagline "Small studio. Big leaps." are proposals.
 - 🟡 Press kit: approve the usage note and the downloadable items (logo, icon, key art, 8 screenshots)
-- ✅ Game name: "Leap UP: Pixel Jump Game" is the official name (studio decision, 2026-10-29). Titles, cards,
+- ✅ Game name: "Leap UP: Combo Jump & Climb" is the official name (store rename; studio decision, 2026-12-10;
+  was "Leap UP: Pixel Jump Game" from 2026-10-29). Titles, cards,
   breadcrumbs and first mentions use it; running text uses the short "Leap UP" like the store description. The URL
   stays `/games/leap-up/`.
 - 🟡 Wordmark color: magenta "STUDIO" (site) vs black "STUDIO" (PNG logo). Which is canonical? (DECISIONS.md D9)

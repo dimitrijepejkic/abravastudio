@@ -17,17 +17,17 @@ test.describe('visitor journeys', () => {
     await expect(page).toHaveURL(/\/games\/$/);
     await expect(page.locator('h1')).toHaveText('Our games');
 
-    await page.getByRole('link', { name: 'Leap UP: Pixel Jump Game', exact: true }).first().click();
+    await page.getByRole('link', { name: 'Leap UP: Combo Jump & Climb', exact: true }).first().click();
     await expect(page).toHaveURL(/\/games\/leap-up\/$/);
-    await expect(page.locator('h1')).toHaveText('Leap UP: Pixel Jump Game');
+    await expect(page.locator('h1')).toHaveText('Leap UP: Combo Jump & Climb');
 
     // Switch language: must land on the same game, in Serbian.
     if (isMobile) await page.getByRole('button', { name: 'Menu' }).click();
     await page.locator('header [data-lang-switch="sr"]').click();
     await expect(page).toHaveURL(/\/sr\/igre\/leap-up\/$/);
     await expect(page.locator('html')).toHaveAttribute('lang', 'sr-Latn');
-    await expect(page.locator('h1')).toHaveText('Leap UP: Pixel Jump Game');
-    await expect(page.getByText('Sasvim običan dan… valjda.')).toBeVisible();
+    await expect(page.locator('h1')).toHaveText('Leap UP: Combo Jump & Climb');
+    await expect(page.getByText('Skoči, kombinuj, penji se.')).toBeVisible();
 
     if (isMobile) await page.getByRole('button', { name: 'Meni' }).click();
     await page.locator('header [data-lang-switch="en"]').click();
@@ -171,7 +171,7 @@ test.describe('interactive components', () => {
     expect(youtube).toEqual([]);
     await page.locator('[data-youtube] a').click();
     const iframe = page.locator('[data-youtube] iframe');
-    await expect(iframe).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/z6GkGEwe-8E/);
+    await expect(iframe).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/Nw5c0ZEF2fs/);
   });
 
   test('mobile menu is keyboard operable and closes with Escape', async ({ page, isMobile }) => {
