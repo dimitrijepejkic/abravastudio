@@ -1,62 +1,62 @@
-# Leap UP: Pixel Jump Game — verified against the live Google Play listing (com.leapup, version 1.1.0,
-# updated 2026-10-26) on 2026-10-29. Only facts visible in the listing, its screenshots, or the studio's own
-# copy belong here.
-# The full title is the official name (studio decision, 2026-10-29); running text uses the short "Leap UP",
-# as the store description does.
-name: 'Leap UP: Pixel Jump Game'
+# Leap UP: Combo Jump & Climb — verified against the live Google Play listing (com.leapup, updated
+# 2026-12-04) on 2026-12-10. Only facts visible in the listing, its screenshots, or the studio's own copy
+# belong here.
+# The full title is the official store name (renamed from "Leap UP: Pixel Jump Game"; studio decision,
+# 2026-12-10). Running text uses the short "Leap UP", as the store description does.
+name: 'Leap UP: Combo Jump & Climb'
 status: available
 featured: true
 order: 1
 
 genre:
-  en: Endless jumper
-  sr: Igra beskrajnog skakanja
+  en: Arcade jumper
+  sr: Arkadna igra skakanja
 
-# Opening line of the store description.
+# Section heading of the store description.
 tagline:
-  en: Totally normal day… probably.
-  sr: Sasvim običan dan… valjda.
+  en: Jump, combo, climb.
+  sr: Skoči, kombinuj, penji se.
 
 # Official short description from the store listing.
 summary:
-  en: 'Pixel-art jumper: tilt to escape the sewer, bounce through NYC, jump higher!'
-  sr: 'Piksel-art skakanje: nagni telefon, pobegni iz kanalizacije, skakući kroz Njujork i skoči više!'
+  en: 'Pixel-art jumper: chain combos, jump higher and climb world after world'
+  sr: 'Piksel-art skakanje: poveži kombo skokove, skoči više i penji se iz sveta u svet'
 
 description:
   en:
-    - Leap UP is a pixel-art endless jumper. Tilt your phone to steer, bounce from platform to platform and see how high you can climb. It’s easy to pick up, hard to put down and perfect for a few spare minutes.
-    - It starts as a totally normal day. Then you fall into the sewer, and the only way out is up, through the streets of New York City, past clouds and rockets, through a black hole and all the way to heaven. The screen keeps climbing and won’t wait for you, and one miss ends the run.
-    - Power-ups help on the way. A jetpack smashes up through platforms, a parachute lets you float down slowly and a magnet pulls in every coin nearby. Spend your coins in the shop on new skins, and watch for the green flag that marks your record height.
+    - Leap UP is a pixel-art arcade jumping game about one long climb. Bounce from platform to platform, chain combos and see how high you can go before the toxic goo catches you.
+    - You fall into the sewer, and the only way out is up, through the streets of New York City, past clouds and rockets, across the moon, through a black hole and all the way to heaven. Every world plays differently, and every run is a new climb.
+    - Skip platforms to build a combo up to x5 and multiply every coin you collect. Spend your coins on skins, combo trails and upgrades, take on daily and weekly missions, and watch for the green flag that marks your record.
   sr:
-    - Leap UP je piksel-art igra beskrajnog skakanja nagore. Naginji telefon da upravljaš, skači s platforme na platformu i proveri koliko visoko možeš da stigneš. Lako se uči, teško se ostavlja i savršena je za par slobodnih minuta.
-    - Sve počinje kao sasvim običan dan. A onda upadneš u kanalizaciju, i jedini izlaz je nagore, kroz ulice Njujorka, pored oblaka i raketa, kroz crnu rupu i sve do raja. Ekran se sam penje i ne čeka te, a jedan promašaj znači kraj partije.
-    - Usput ti pomažu pojačanja. Mlazni ranac probija platforme na putu nagore, padobran te polako spušta, a magnet privlači sve novčiće u blizini. Novčiće troši u prodavnici na nove izglede lika i prati zelenu zastavicu koja označava visinu tvog rekorda.
+    - Leap UP je piksel-art arkadna igra skakanja o jednom dugom penjanju. Skači s platforme na platformu, povezuj kombo skokove i proveri koliko visoko možeš da stigneš pre nego što te otrovna sluz sustigne.
+    - Upadneš u kanalizaciju, a jedini izlaz je nagore, kroz ulice Njujorka, pored oblaka i raketa, preko Meseca, kroz crnu rupu i sve do raja. Svaki svet se igra drugačije, a svaka partija je novo penjanje.
+    - Preskači platforme da podigneš kombo do x5 i pomnožiš svaki novčić koji pokupiš. Novčiće troši na izglede lika, kombo tragove i nadogradnje, rešavaj dnevne i nedeljne misije i prati zelenu zastavicu koja označava tvoj rekord.
 
 features:
-  - title: { en: Tilt to steer, sr: Nagni i upravljaj }
+  - title: { en: Combo jumps, sr: Kombo skokovi }
     text:
-      en: Tilt your phone left and right to guide every jump. Land on a platform and you bounce up on your own.
-      sr: Naginji telefon levo i desno i usmeravaj svaki skok. Kad se dočekaš na platformu, sam odskačeš nagore.
+      en: Jump over a platform to start a combo and keep skipping to raise it from x2 to x5. Land at full speed and you bounce even higher.
+      sr: Preskoči platformu da započneš kombo i nastavi da preskačeš da ga podigneš sa x2 na x5. Doskoči punom brzinom i odskočićeš još više.
+  - title: { en: Tilt or touch, sr: Nagni ili dodirni }
+    text:
+      en: Tilt your phone to steer, or hold the left or right side of the screen. A short tutorial lets you try both.
+      sr: Naginji telefon da upravljaš ili drži levu ili desnu stranu ekrana. Kratko uputstvo ti daje da probaš oba načina.
   - title: { en: Sewer to heaven, sr: Od kanalizacije do raja }
     text:
-      en: 'Six worlds, one climb: the sewer, New York City, the sky, a sky full of rockets, a black hole and heaven.'
-      sr: 'Šest svetova, jedno penjanje: kanalizacija, Njujork, nebo, nebo puno raketa, crna rupa i raj.'
+      en: 'Six worlds, one climb: the sewer, New York City, the sky, the moon, a black hole and heaven. The toxic goo keeps rising, so don’t stop.'
+      sr: 'Šest svetova, jedno penjanje: kanalizacija, Njujork, nebo, Mesec, crna rupa i raj. Otrovna sluz stalno raste, zato ne staj.'
   - title: { en: Power-ups, sr: Pojačanja }
     text:
-      en: A jetpack to smash upward, a parachute to float down slowly and a magnet that pulls in every coin nearby.
-      sr: Mlazni ranac za proboj nagore, padobran za lagano spuštanje i magnet koji privlači sve novčiće u blizini.
-  - title: { en: Beat your record, sr: Obori rekord }
+      en: A jetpack to smash upward, Wind Rider to ride the wind, a magnet for nearby coins and a very rare UFO that beams you up when you fall.
+      sr: Mlazni ranac za proboj nagore, Wind Rider za jahanje na vetru, magnet za obližnje novčiće i veoma redak NLO koji te spasi kad padneš.
+  - title: { en: 'Skins, trails & missions', sr: 'Izgledi, tragovi i misije' }
     text:
-      en: There’s no finish line. A green flag marks your best height, so you always know when you beat it.
-      sr: Cilja nema. Zelena zastavica stoji na visini tvog rekorda, pa tačno vidiš kada ga obaraš.
-  - title: { en: Coins & skins, sr: Novčići i izgledi }
-    text:
-      en: Grab coins on the way up, including rare turquoise ones, and unlock animated skins in the shop.
-      sr: Skupljaj novčiće usput, među njima i retke tirkizne, i otključavaj animirane izglede lika u prodavnici.
+      en: Unlock skins from the Frog to the Ninja and combo trails that blaze behind you at x5. Daily and weekly missions and a 7-day login calendar bring coin rewards.
+      sr: Otključaj izglede od Žabe do Nindže i kombo tragove koji plamte za tobom na x5. Dnevne i nedeljne misije i kalendar prijava od 7 dana donose novčiće.
   - title: { en: Fair play, sr: Fer igra }
     text:
-      en: 'No forced video ads: you only watch one if you choose to. Plays offline, no Wi-Fi needed.'
-      sr: 'Bez prisilnih video reklama: gledaš ih samo ako želiš. Igra radi i bez interneta.'
+      en: Plays offline, no Wi-Fi needed. Video ads only when you choose to watch one, and players under 16 see no ads.
+      sr: Igra radi i bez interneta. Video reklame gledaš samo kad sam izabereš, a igrači mlađi od 16 godina ne vide reklame.
 
 platforms:
   android:
@@ -73,43 +73,43 @@ keyArtAlt:
 
 # The store screenshots, in store order. Their captions are part of the image, in English.
 screenshots:
-  - src: ../../assets/games/leap-up/screenshots/01-tilt-jump-climb.png
-    alt:
-      en: Caption “Tilt. Jump. Climb!”, with the hero bouncing between cloud platforms in the night sky.
-      sr: Natpis „Nagni. Skoči. Penji se!”, a junak skakuće po oblacima na noćnom nebu.
-  - src: ../../assets/games/leap-up/screenshots/02-jetpack.png
-    alt:
-      en: Caption “Smash up with a jetpack!”, with the hero flying up on a jetpack and breaking through a cloud platform.
-      sr: Natpis „Probij se mlaznim rancem!”, a junak leti nagore s mlaznim rancem i razbija oblak.
-  - src: ../../assets/games/leap-up/screenshots/03-beat-your-record.png
-    alt:
-      en: Caption “Beat your record!”, with a green flag marking the record height among rockets in the night sky.
-      sr: Natpis „Obori svoj rekord!”, a zelena zastavica označava visinu rekorda među raketama na noćnom nebu.
-  - src: ../../assets/games/leap-up/screenshots/04-grab-every-coin.png
-    alt:
-      en: Caption “Grab every coin”, with the magnet power-up pulling nearby coins toward the hero.
-      sr: Natpis „Pokupi svaki novčić”, a magnet privlači obližnje novčiće ka junaku.
-  - src: ../../assets/games/leap-up/screenshots/05-sewer-to-heaven.png
+  - src: ../../assets/games/leap-up/screenshots/01-escape-the-toxic-goo.png
     featured: true
     alt:
-      en: Caption “From the sewer to heaven”, over four worlds side by side, the sewer, a New York skyscraper, a black hole and the gates of heaven.
-      sr: Natpis „Od kanalizacije do raja”, iznad četiri sveta jedan pored drugog, kanalizacije, njujorškog nebodera, crne rupe i rajske kapije.
-  - src: ../../assets/games/leap-up/screenshots/06-shop.png
+      en: Caption “Escape the toxic goo!”, with the hero jumping between pipes on a sewer wall as a green goo hand rises from below.
+      sr: Natpis „Pobegni od otrovne sluzi!”, a junak skače između cevi na zidu kanalizacije dok se odozdo diže zelena ruka od sluzi.
+  - src: ../../assets/games/leap-up/screenshots/02-combo-jumps.png
     alt:
-      en: Caption “Unlock 4 skins”, with the shop offering the Ninja skin for 2,500 coins.
-      sr: Natpis „Otključaj 4 izgleda”, a prodavnica nudi nindža izgled za 2.500 novčića.
-  - src: ../../assets/games/leap-up/screenshots/07-how-high.png
+      en: Caption “Combo jumps!”, with the hero blazing upward through the night sky on an x5 “Unstoppable!” combo.
+      sr: Natpis „Kombo skokovi!”, a junak plamti nagore kroz noćno nebo uz kombo x5 „Unstoppable!”.
+  - src: ../../assets/games/leap-up/screenshots/03-steer-fast-jump-higher.png
     alt:
-      en: Caption “How high can you go?”, with the hero climbing past rockets that fly sideways.
-      sr: Natpis „Koliko visoko možeš?”, a junak se penje pored raketa koje lete bočno.
-  - src: ../../assets/games/leap-up/screenshots/08-one-more-try.png
+      en: Caption “Steer fast, jump higher!”, with the hero leaping past several platforms on an x3 “Great!” combo.
+      sr: Natpis „Upravljaj brzo, skoči više!”, a junak preskače nekoliko platformi uz kombo x3 „Great!”.
+  - src: ../../assets/games/leap-up/screenshots/04-skins-and-trails.png
     alt:
-      en: Caption “One more try?”, over the Game Over screen with a new best score of 1040, 1104 coins earned and a Reset button.
-      sr: Natpis „Još jedan pokušaj?”, iznad ekrana za kraj igre sa novim najboljim rezultatom 1040, 1104 osvojena novčića i dugmetom Reset.
+      en: Caption “Unlock skins and trails”, with the Ninja skin leaving a purple trail behind it in the night sky.
+      sr: Natpis „Otključaj izglede i tragove”, a nindža izgled ostavlja ljubičasti trag za sobom na noćnom nebu.
+  - src: ../../assets/games/leap-up/screenshots/05-beat-your-record.png
+    alt:
+      en: Caption “Beat your record!”, with the hero in a space helmet among rockets and a green flag marking the record height.
+      sr: Natpis „Obori svoj rekord!”, a junak u svemirskom šlemu leti među raketama dok zelena zastavica označava visinu rekorda.
+  - src: ../../assets/games/leap-up/screenshots/06-black-hole.png
+    alt:
+      en: Caption “A black hole eats worlds!”, with a swirling black hole and the message “The black hole swallowed every world…”.
+      sr: Natpis „Crna rupa guta svetove!”, sa vrtložnom crnom rupom i porukom „The black hole swallowed every world…”.
+  - src: ../../assets/games/leap-up/screenshots/07-jetpack.png
+    alt:
+      en: Caption “Smash up with a jetpack!”, with a cat skin breaking through a cloud platform on a jetpack while magnets pull in coins.
+      sr: Natpis „Probij se mlaznim rancem!”, a izgled mačke s mlaznim rancem razbija oblak dok magneti privlače novčiće.
+  - src: ../../assets/games/leap-up/screenshots/08-six-worlds.png
+    alt:
+      en: Caption “Climb through six worlds!”, with a princess skin reaching the new world, Heaven.
+      sr: Natpis „Penji se kroz šest svetova!”, a izgled princeze stiže u novi svet, raj.
 
 trailer:
-  youtubeId: z6GkGEwe-8E
-  title: 'Leap UP: Pixel Jump Game - Official Mobile Game Trailer'
+  youtubeId: Nw5c0ZEF2fs
+  title: 'Leap UP: Combo Jump & Climb - Gameplay Trailer'
   poster: ../../assets/games/leap-up/trailer-poster.jpg
 
 links:
@@ -118,8 +118,8 @@ links:
 
 seo:
   title:
-    en: 'Leap UP: Pixel Jump Game for Android'
-    sr: 'Leap UP: Pixel Jump Game za Android'
+    en: 'Leap UP: Combo Jump & Climb for Android'
+    sr: 'Leap UP: Combo Jump & Climb za Android'
   description:
-    en: 'Tilt to escape the sewer and climb all the way to heaven. Leap UP: Pixel Jump Game is a pixel-art endless jumper by Abrava Studio, out now on Google Play.'
-    sr: 'Nagni telefon, pobegni iz kanalizacije i penji se sve do raja. Leap UP: Pixel Jump Game je piksel-art igra studija Abrava Studio, dostupna na Google Play-u.'
+    en: 'Chain combos and climb from the sewer all the way to heaven. Leap UP: Combo Jump & Climb is a pixel-art arcade jumper by Abrava Studio, out now on Google Play.'
+    sr: 'Poveži kombo skokove i penji se od kanalizacije sve do raja. Leap UP: Combo Jump & Climb je piksel-art igra studija Abrava Studio, dostupna na Google Play-u.'
