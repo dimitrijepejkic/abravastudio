@@ -10,5 +10,7 @@
   },
   // Production domains are attached in the Cloudflare dashboard at cutover (see DEPLOYMENT.md).
   "workers_dev": true,
-  "preview_urls": true
+  "preview_urls": true,
+  // Required by `npx wrangler preview` (non-production branch builds). Empty: everything above applies to previews.
+  "previews": {}
 }
