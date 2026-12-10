@@ -58,12 +58,14 @@ Odobreno 29.10.2026 posle pregleda preview-a („sve izgleda dobro”): ostaju t
   - Build command: `npm run build`
   - Deploy command: `npx wrangler deploy`
   - Non-production branch builds: **uključeno** (`npx wrangler preview`)
-- [ ] (Opciono) **Analytics & Logs → Web Analytics → Add site**, pa token upiši kao build varijablu
-      `PUBLIC_CF_ANALYTICS_TOKEN`
+- [x] (Opciono) **Analytics & Logs → Web Analytics → Add site**, pa token upiši kao build varijablu
+      `PUBLIC_CF_ANALYTICS_TOKEN`. Sajt je bio „disabled“ (beacon je dobijao 404). Uključen 2026-10-30 sa
+      ručnom JS snippet instalacijom (bez automatskog ubacivanja, da ne bude dupli beacon). Provereno:
+      `/cdn-cgi/rum` vraća 204.
 - [ ] Posle toga `site-v2` dobija **preview link** (test verzija koju Google ne indeksira).
       Build grane `main` će pasti dok se ne uradi prelazak. To je očekivano.
 
-## 7. Pregled test verzije (ti + ja)
+## 7. Pregled sajta (ti + ja)
 
 - [ ] Preview link na telefonu i računaru, oba jezika
 - [ ] Lighthouse merenje na preview linku (ja), rezultati u SEO_CHECKLIST.md
